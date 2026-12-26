@@ -5,7 +5,6 @@
 </p>📌 About the Project
 
 The Smart File Compression & Decompression System is a C++ project designed to reduce file size through compression and restore the original data through decompression.
-
 The main objective is to understand how file compression works, how data can be stored efficiently, and how compressed information can be reconstructed.
 
 This project focuses on implementing core C++ programming concepts to develop a simple, efficient, and user-friendly file management solution.
